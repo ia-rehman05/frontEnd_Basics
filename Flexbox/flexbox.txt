@@ -1,0 +1,27 @@
+
+ >> Flexbox One-dimensional Layout Model; Align items horizontally OR vertically
+ >> Create responsive layouts without floats or positioning hacks
+>> Before Flexbox, layouts used:
+    >>     float ❌           >>    position ❌              >>   inline-block ❌
+
+Problems:
+>>  Hard to center items    >>  Layout breaks on different screens  >>  Complex calculations
+
+Justify Content:  Aligns items horizontally (main axis)
+>> flex-start	    Items move to start
+>> flex-end	        Items move to end
+>> center       	Items move to center
+>> space-between	Equal space between items
+>> space-around	    Space around items
+>> space-evenly	    Equal space everywhere
+>> start	        Logical start
+>> end	            Logical end
+
+
+Align Items:  Aligns items vertically (cross axis)
+>> flex-start	    Items move to top
+>> flex-end	        Items move to bottom
+>> center       	Items move to center
+>> baseline	        Items align to their text baselines
+>> stretch	        Items stretch to fill container
+
